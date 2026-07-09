@@ -1,0 +1,1433 @@
+{
+  "abono": {
+    "word": "abono",
+    "definition": "Material que se pone en la tierra para ayudar a crecer a las plantas.",
+    "variations": [
+      "abono",
+      "abonos"
+    ],
+    "emoji": "🌱🪴"
+  },
+  "acariciar": {
+    "word": "acariciar",
+    "definition": "Tocar a alguien o a un animal con suavidad y cariño.",
+    "variations": [
+      "acariciar",
+      "acariciaban",
+      "acarició"
+    ],
+    "emoji": "🤲🐶"
+  },
+  "administración": {
+    "word": "administración",
+    "definition": "Trabajo de organizar, dirigir o cuidar asuntos de un lugar o institución.",
+    "variations": [
+      "administración",
+      "administraciones"
+    ],
+    "emoji": "📋🏛️"
+  },
+  "aldeas": {
+    "word": "aldeas",
+    "definition": "Poblados pequeños donde vive una comunidad.",
+    "variations": [
+      "aldea",
+      "aldeas"
+    ],
+    "emoji": "🏘️🌿"
+  },
+  "ancianos": {
+    "word": "ancianos",
+    "definition": "Personas de mucha edad.",
+    "variations": [
+      "anciano",
+      "ancianos",
+      "anciana",
+      "ancianas"
+    ],
+    "emoji": "👴👵"
+  },
+  "anillo": {
+    "word": "anillo",
+    "definition": "Círculo que rodea algo; algunos planetas tienen anillos.",
+    "variations": [
+      "anillo",
+      "anillos"
+    ],
+    "emoji": "⭕🪐"
+  },
+  "anteojos": {
+    "word": "anteojos",
+    "definition": "Otro nombre para los lentes que ayudan a ver mejor.",
+    "variations": [
+      "anteojo",
+      "anteojos"
+    ],
+    "emoji": "👓"
+  },
+  "aprendizaje": {
+    "word": "aprendizaje",
+    "definition": "Proceso de aprender cosas nuevas.",
+    "variations": [
+      "aprendizaje",
+      "aprendizajes"
+    ],
+    "emoji": "🧠📘"
+  },
+  "árbol": {
+    "word": "árbol",
+    "definition": "Planta grande con tronco, ramas y hojas.",
+    "variations": [
+      "árbol",
+      "árboles"
+    ],
+    "emoji": "🌳🍃"
+  },
+  "arco": {
+    "word": "arco",
+    "definition": "Estructura donde se hacen goles en algunos juegos como el fútbol.",
+    "variations": [
+      "arco",
+      "arcos"
+    ],
+    "emoji": "🥅⚽"
+  },
+  "artesanos": {
+    "word": "artesanos",
+    "definition": "Personas que hacen objetos con sus manos y con habilidad.",
+    "variations": [
+      "artesano",
+      "artesanos",
+      "artesana",
+      "artesanas"
+    ],
+    "emoji": "🧵🪵"
+  },
+  "atardecer": {
+    "word": "atardecer",
+    "definition": "Momento del día cuando el sol comienza a ocultarse y llega la noche.",
+    "variations": [
+      "atardecer",
+      "atardeceres"
+    ],
+    "emoji": "🌅☀️"
+  },
+  "atrapada": {
+    "word": "atrapada",
+    "definition": "Que no puede salir o moverse porque quedó encerrada en un lugar.",
+    "variations": [
+      "atrapada",
+      "atrapado",
+      "atrapadas",
+      "atrapados"
+    ],
+    "emoji": "🕸️😟"
+  },
+  "azucena": {
+    "word": "azucena",
+    "definition": "Flor grande y elegante, muchas veces de color blanco.",
+    "variations": [
+      "azucena",
+      "azucenas"
+    ],
+    "emoji": "🌸🤍"
+  },
+  "bandera": {
+    "word": "bandera",
+    "definition": "Tela con colores y símbolos que representa a un país.",
+    "variations": [
+      "bandera",
+      "banderas"
+    ],
+    "emoji": "🏳️🇵🇾"
+  },
+  "barro": {
+    "word": "barro",
+    "definition": "Tierra mojada y blanda.",
+    "variations": [
+      "barro"
+    ],
+    "emoji": "🟤💧"
+  },
+  "basura": {
+    "word": "basura",
+    "definition": "Desechos o cosas que ya no sirven y deben tirarse en su lugar.",
+    "variations": [
+      "basura",
+      "basuras"
+    ],
+    "emoji": "🗑️🚯"
+  },
+  "bosque": {
+    "word": "bosque",
+    "definition": "Lugar con muchos árboles y plantas.",
+    "variations": [
+      "bosque",
+      "bosques"
+    ],
+    "emoji": "🌲🌳"
+  },
+  "brisa": {
+    "word": "brisa",
+    "definition": "Viento suave y agradable.",
+    "variations": [
+      "brisa",
+      "brisas"
+    ],
+    "emoji": "🍃💨"
+  },
+  "brote": {
+    "word": "brote",
+    "definition": "Parte nueva y pequeña que nace en una planta o en un árbol.",
+    "variations": [
+      "brote",
+      "brotes"
+    ],
+    "emoji": "🌱🍃"
+  },
+  "calor": {
+    "word": "calor",
+    "definition": "Sensación de alta temperatura.",
+    "variations": [
+      "calor"
+    ],
+    "emoji": "☀️🔥"
+  },
+  "campanadas": {
+    "word": "campanadas",
+    "definition": "Sonidos que hace una campana al tocarse.",
+    "variations": [
+      "campanada",
+      "campanadas"
+    ],
+    "emoji": "🔔🎶"
+  },
+  "canoa": {
+    "word": "canoa",
+    "definition": "Embarcación pequeña y angosta que se mueve sobre el agua.",
+    "variations": [
+      "canoa",
+      "canoas"
+    ],
+    "emoji": "🛶🌊"
+  },
+  "cascabeleo": {
+    "word": "cascabeleo",
+    "definition": "Sonido parecido al de una campanilla o cascabel.",
+    "variations": [
+      "cascabeleo",
+      "cascabeleos"
+    ],
+    "emoji": "🔔🐍"
+  },
+  "catedral": {
+    "word": "catedral",
+    "definition": "Iglesia principal e importante de una ciudad.",
+    "variations": [
+      "catedral",
+      "catedrales"
+    ],
+    "emoji": "⛪🔔"
+  },
+  "cavernas": {
+    "word": "cavernas",
+    "definition": "Cuevas grandes en la tierra o en las montañas.",
+    "variations": [
+      "caverna",
+      "cavernas"
+    ],
+    "emoji": "🪨🌑"
+  },
+  "cazar": {
+    "word": "cazar",
+    "definition": "Buscar y atrapar animales.",
+    "variations": [
+      "cazar",
+      "cazan",
+      "cazaba",
+      "cazaban"
+    ],
+    "emoji": "🏹🦜"
+  },
+  "chacra": {
+    "word": "chacra",
+    "definition": "Terreno donde se siembra y se trabaja la tierra para producir alimentos.",
+    "variations": [
+      "chacra",
+      "chacras"
+    ],
+    "emoji": "🌾🚜"
+  },
+  "colectar": {
+    "word": "colectar",
+    "definition": "Juntar cosas.",
+    "variations": [
+      "colectar",
+      "colectaba",
+      "colectar"
+    ],
+    "emoji": "👜🪴"
+  },
+  "colina": {
+    "word": "colina",
+    "definition": "Elevación pequeña del terreno, más baja que una montaña.",
+    "variations": [
+      "colina",
+      "colinas"
+    ],
+    "emoji": "⛰️🌿"
+  },
+  "colonial": {
+    "word": "colonial",
+    "definition": "Relacionado con el tiempo en que un territorio era dominado por otro país.",
+    "variations": [
+      "colonial",
+      "coloniales"
+    ],
+    "emoji": "📜🏰"
+  },
+  "comunidad": {
+    "word": "comunidad",
+    "definition": "Grupo de personas que vive unida o comparte un lugar y costumbres.",
+    "variations": [
+      "comunidad",
+      "comunidades"
+    ],
+    "emoji": "👥🏘️"
+  },
+  "comunidades": {
+    "word": "comunidades",
+    "definition": "Grupos de personas que viven juntas o cercanas y comparten costumbres o trabajo.",
+    "variations": [
+      "comunidad",
+      "comunidades"
+    ],
+    "emoji": "👨‍👩‍👧‍👦🤝"
+  },
+  "conquistar": {
+    "word": "conquistar",
+    "definition": "Tomar control de un lugar o pueblo, muchas veces por la fuerza.",
+    "variations": [
+      "conquistar",
+      "conquistó",
+      "conquistaban",
+      "conquista"
+    ],
+    "emoji": "⚔️🏳️"
+  },
+  "continente": {
+    "word": "continente",
+    "definition": "Cada una de las grandes extensiones de tierra del planeta, como América.",
+    "variations": [
+      "continente",
+      "continentes"
+    ],
+    "emoji": "🌍🗺️"
+  },
+  "cuaderno": {
+    "word": "cuaderno",
+    "definition": "Libro de hojas para escribir o dibujar.",
+    "variations": [
+      "cuaderno",
+      "cuadernos"
+    ],
+    "emoji": "📓✏️"
+  },
+  "cuento": {
+    "word": "cuento",
+    "definition": "Relato corto que narra una historia.",
+    "variations": [
+      "cuento",
+      "cuentos"
+    ],
+    "emoji": "📖✨"
+  },
+  "cultivar": {
+    "word": "cultivar",
+    "definition": "Trabajar la tierra o cuidar plantas para que crezcan.",
+    "variations": [
+      "cultivar",
+      "cultivaban",
+      "cultiva"
+    ],
+    "emoji": "🌱🧑‍🌾"
+  },
+  "cultivos": {
+    "word": "cultivos",
+    "definition": "Plantas que se siembran y cuidan para obtener alimento u otros productos.",
+    "variations": [
+      "cultivo",
+      "cultivos"
+    ],
+    "emoji": "🌽🌱"
+  },
+  "desastre": {
+    "word": "desastre",
+    "definition": "Situación de gran desorden o daño.",
+    "variations": [
+      "desastre",
+      "desastres"
+    ],
+    "emoji": "⚠️😟"
+  },
+  "desbordarse": {
+    "word": "desbordarse",
+    "definition": "Pasar los límites, como cuando el agua del río sale de su cauce.",
+    "variations": [
+      "desbordarse",
+      "desborda",
+      "desbordó",
+      "desbordado"
+    ],
+    "emoji": "🌊⚠️"
+  },
+  "dios": {
+    "word": "dios",
+    "definition": "Ser superior en el que creen algunas personas o pueblos.",
+    "variations": [
+      "dios",
+      "dioses"
+    ],
+    "emoji": "✨🙏"
+  },
+  "diversidad": {
+    "word": "diversidad",
+    "definition": "Variedad de personas, ideas o formas de ser; significa que no todos somos iguales.",
+    "variations": [
+      "diversidad",
+      "diverso",
+      "diversa",
+      "diversos",
+      "diversas"
+    ],
+    "emoji": "🌈👫"
+  },
+  "doctor": {
+    "word": "doctor",
+    "definition": "Persona que revisa y cuida la salud de otras personas.",
+    "variations": [
+      "doctor",
+      "doctora",
+      "doctores",
+      "doctoras"
+    ],
+    "emoji": "🩺👨‍⚕️👩‍⚕️"
+  },
+  "domésticas": {
+    "word": "domésticas",
+    "definition": "Relacionadas con las tareas del hogar.",
+    "variations": [
+      "doméstica",
+      "domésticas",
+      "doméstico",
+      "domésticos"
+    ],
+    "emoji": "🏠🧹"
+  },
+  "emociones": {
+    "word": "emociones",
+    "definition": "Sentimientos que una persona puede tener, como alegría, tristeza o miedo.",
+    "variations": [
+      "emoción",
+      "emociones"
+    ],
+    "emoji": "😊😢💛"
+  },
+  "entusiasmo": {
+    "word": "entusiasmo",
+    "definition": "Alegría y ganas de hacer algo.",
+    "variations": [
+      "entusiasmo",
+      "entusiasmado",
+      "entusiasmada"
+    ],
+    "emoji": "😄✨"
+  },
+  "espacio": {
+    "word": "espacio",
+    "definition": "Lugar enorme donde están el Sol, la Luna, las estrellas y los planetas.",
+    "variations": [
+      "espacio",
+      "espacios"
+    ],
+    "emoji": "🌌✨"
+  },
+  "especie": {
+    "word": "especie",
+    "definition": "Grupo de seres vivos que se parecen entre sí y pueden tener crías semejantes.",
+    "variations": [
+      "especie",
+      "especies"
+    ],
+    "emoji": "🦋🌿"
+  },
+  "expedición": {
+    "word": "expedición",
+    "definition": "Viaje o recorrido para observar, buscar o descubrir algo.",
+    "variations": [
+      "expedición",
+      "expediciones"
+    ],
+    "emoji": "🧭🥾"
+  },
+  "experimentar": {
+    "word": "experimentar",
+    "definition": "Probar o sentir algo para conocerlo mejor.",
+    "variations": [
+      "experimentar",
+      "experimentó",
+      "experimentaron"
+    ],
+    "emoji": "🧪🤔"
+  },
+  "explorador": {
+    "word": "explorador",
+    "definition": "Persona que busca, descubre y recorre lugares o cosas nuevas.",
+    "variations": [
+      "explorador",
+      "exploradora",
+      "exploradores",
+      "exploradoras"
+    ],
+    "emoji": "🧭🔎"
+  },
+  "explorar": {
+    "word": "explorar",
+    "definition": "Observar y recorrer un lugar para descubrir cosas nuevas.",
+    "variations": [
+      "explorar",
+      "explora",
+      "exploran",
+      "explorador",
+      "exploradores"
+    ],
+    "emoji": "🔎🌍"
+  },
+  "frondoso": {
+    "word": "frondoso",
+    "definition": "Que tiene muchas hojas y ramas.",
+    "variations": [
+      "frondoso",
+      "frondosa",
+      "frondosos",
+      "frondosas"
+    ],
+    "emoji": "🌳🍃"
+  },
+  "fruto": {
+    "word": "fruto",
+    "definition": "Parte de una planta o árbol que puede contener semillas.",
+    "variations": [
+      "fruto",
+      "frutos"
+    ],
+    "emoji": "🍎🍊"
+  },
+  "frutos": {
+    "word": "frutos",
+    "definition": "Parte de algunas plantas o árboles que puede servir de alimento.",
+    "variations": [
+      "fruto",
+      "frutos"
+    ],
+    "emoji": "🍎🌳"
+  },
+  "gas": {
+    "word": "gas",
+    "definition": "Sustancia que no tiene forma fija y que puede estar en el aire.",
+    "variations": [
+      "gas",
+      "gases"
+    ],
+    "emoji": "💨"
+  },
+  "generoso": {
+    "word": "generoso",
+    "definition": "Que comparte lo que tiene y ayuda a otros.",
+    "variations": [
+      "generoso",
+      "generosa",
+      "generosos",
+      "generosas"
+    ],
+    "emoji": "🤲💛"
+  },
+  "girar": {
+    "word": "girar",
+    "definition": "Moverse dando vueltas alrededor de algo.",
+    "variations": [
+      "girar",
+      "gira",
+      "giran",
+      "girando"
+    ],
+    "emoji": "🌀🪐"
+  },
+  "gravedad": {
+    "word": "gravedad",
+    "definition": "Fuerza que atrae los objetos y hace que no salgan flotando lejos.",
+    "variations": [
+      "gravedad"
+    ],
+    "emoji": "🧲🪐"
+  },
+  "guaraníes": {
+    "word": "guaraníes",
+    "definition": "Pueblo indígena que habitó y habita parte del territorio de Paraguay y otras regiones de Sudamérica.",
+    "variations": [
+      "guaraní",
+      "guaraníes"
+    ],
+    "emoji": "🌿🛖"
+  },
+  "gusano": {
+    "word": "gusano",
+    "definition": "Animal pequeño, alargado y blando que vive en la tierra o en plantas.",
+    "variations": [
+      "gusano",
+      "gusanos"
+    ],
+    "emoji": "🪱"
+  },
+  "herida": {
+    "word": "herida",
+    "definition": "Daño en la piel o en el cuerpo por un golpe, corte o raspón.",
+    "variations": [
+      "herida",
+      "heridas"
+    ],
+    "emoji": "🩹🤕"
+  },
+  "herramientas": {
+    "word": "herramientas",
+    "definition": "Objetos que se usan para hacer un trabajo o una tarea.",
+    "variations": [
+      "herramienta",
+      "herramientas"
+    ],
+    "emoji": "🛠️🪓"
+  },
+  "hocico": {
+    "word": "hocico",
+    "definition": "Parte de la cara de algunos animales donde están la nariz y la boca.",
+    "variations": [
+      "hocico",
+      "hocicos"
+    ],
+    "emoji": "🐶👃"
+  },
+  "hormiga": {
+    "word": "hormiga",
+    "definition": "Insecto pequeño que vive y trabaja en grupo.",
+    "variations": [
+      "hormiga",
+      "hormigas"
+    ],
+    "emoji": "🐜"
+  },
+  "hospital": {
+    "word": "hospital",
+    "definition": "Lugar donde atienden y curan a las personas enfermas o lastimadas.",
+    "variations": [
+      "hospital",
+      "hospitales"
+    ],
+    "emoji": "🏥🩺"
+  },
+  "huellas": {
+    "word": "huellas",
+    "definition": "Marcas que dejan los pies, las patas o el paso de alguien o algo.",
+    "variations": [
+      "huella",
+      "huellas"
+    ],
+    "emoji": "👣🐾"
+  },
+  "huerta": {
+    "word": "huerta",
+    "definition": "Terreno pequeño donde se cultivan plantas, verduras o frutas.",
+    "variations": [
+      "huerta",
+      "huertas"
+    ],
+    "emoji": "🥕🌱"
+  },
+  "húmedo": {
+    "word": "húmedo",
+    "definition": "Que tiene un poco de agua o está mojado.",
+    "variations": [
+      "húmedo",
+      "húmeda",
+      "húmedos",
+      "húmedas"
+    ],
+    "emoji": "💧🌫️"
+  },
+  "humo": {
+    "word": "humo",
+    "definition": "Gas que sale del fuego o de algunos vehículos y ensucia el aire.",
+    "variations": [
+      "humo",
+      "humos"
+    ],
+    "emoji": "💨🚗"
+  },
+  "independencia": {
+    "word": "independencia",
+    "definition": "Situación en la que un país es libre y no depende del gobierno de otro.",
+    "variations": [
+      "independencia",
+      "independencias"
+    ],
+    "emoji": "🇵🇾🎉"
+  },
+  "indígenas": {
+    "word": "indígenas",
+    "definition": "Pueblos originarios de un lugar, que vivían allí antes de la llegada de otros pueblos.",
+    "variations": [
+      "indígena",
+      "indígenas"
+    ],
+    "emoji": "🌎🏹"
+  },
+  "insecto": {
+    "word": "insecto",
+    "definition": "Animal pequeño con seis patas, como la mariposa o la hormiga.",
+    "variations": [
+      "insecto",
+      "insectos"
+    ],
+    "emoji": "🐞🦗"
+  },
+  "inspirar": {
+    "word": "inspirar",
+    "definition": "Dar una idea o servir de ejemplo para crear algo.",
+    "variations": [
+      "inspirar",
+      "inspiró",
+      "inspiraron",
+      "inspirado"
+    ],
+    "emoji": "✨💡"
+  },
+  "inundación": {
+    "word": "inundación",
+    "definition": "Entrada o acumulación de mucha agua en un lugar que normalmente está seco.",
+    "variations": [
+      "inundación",
+      "inundaciones",
+      "inundar",
+      "inunda"
+    ],
+    "emoji": "🌊🏠"
+  },
+  "investigar": {
+    "word": "investigar",
+    "definition": "Buscar información o mirar con atención para aprender algo.",
+    "variations": [
+      "investigar",
+      "investiga",
+      "investigó",
+      "investigación"
+    ],
+    "emoji": "🔎🧠"
+  },
+  "invierno": {
+    "word": "invierno",
+    "definition": "Estación del año en la que hace más frío.",
+    "variations": [
+      "invierno",
+      "inviernos"
+    ],
+    "emoji": "❄️🥶"
+  },
+  "jardín": {
+    "word": "jardín",
+    "definition": "Lugar donde se cultivan flores, plantas y a veces árboles.",
+    "variations": [
+      "jardín",
+      "jardines"
+    ],
+    "emoji": "🌷🏡"
+  },
+  "jazmín": {
+    "word": "jazmín",
+    "definition": "Flor pequeña y fragante, generalmente de color blanco.",
+    "variations": [
+      "jazmín",
+      "jazmines"
+    ],
+    "emoji": "🤍🌼"
+  },
+  "Júpiter": {
+    "word": "Júpiter",
+    "definition": "Planeta más grande del sistema solar.",
+    "variations": [
+      "Júpiter"
+    ],
+    "emoji": "🪐"
+  },
+  "lapacho": {
+    "word": "lapacho",
+    "definition": "Árbol conocido por sus flores de colores llamativos.",
+    "variations": [
+      "lapacho",
+      "lapachos"
+    ],
+    "emoji": "🌸🌳"
+  },
+  "lentes": {
+    "word": "lentes",
+    "definition": "Objeto que se usa delante de los ojos para ver mejor.",
+    "variations": [
+      "lente",
+      "lentes"
+    ],
+    "emoji": "👓👀"
+  },
+  "leyenda": {
+    "word": "leyenda",
+    "definition": "Relato tradicional que cuenta hechos antiguos o maravillosos.",
+    "variations": [
+      "leyenda",
+      "leyendas"
+    ],
+    "emoji": "📖✨"
+  },
+  "libre": {
+    "word": "libre",
+    "definition": "Que tiene libertad y no está bajo dominio de otro.",
+    "variations": [
+      "libre",
+      "libres"
+    ],
+    "emoji": "🕊️✨"
+  },
+  "lluvia": {
+    "word": "lluvia",
+    "definition": "Agua que cae de las nubes.",
+    "variations": [
+      "lluvia",
+      "lluvias",
+      "llueve"
+    ],
+    "emoji": "🌧️💦"
+  },
+  "lupa": {
+    "word": "lupa",
+    "definition": "Objeto con vidrio que hace ver más grandes las cosas pequeñas.",
+    "variations": [
+      "lupa",
+      "lupas"
+    ],
+    "emoji": "🔍"
+  },
+  "luz": {
+    "word": "luz",
+    "definition": "Claridad que permite ver las cosas.",
+    "variations": [
+      "luz",
+      "luces"
+    ],
+    "emoji": "💡☀️"
+  },
+  "madera": {
+    "word": "madera",
+    "definition": "Material que se obtiene del tronco de los árboles.",
+    "variations": [
+      "madera",
+      "maderas"
+    ],
+    "emoji": "🪵🌳"
+  },
+  "maloca": {
+    "word": "maloca",
+    "definition": "Casa grande donde vivían varias personas o familias en algunos pueblos indígenas.",
+    "variations": [
+      "maloca",
+      "malocas"
+    ],
+    "emoji": "🏠🛖"
+  },
+  "mariposa": {
+    "word": "mariposa",
+    "definition": "Insecto de alas grandes y coloridas que vuela de flor en flor.",
+    "variations": [
+      "mariposa",
+      "mariposas"
+    ],
+    "emoji": "🦋🌸"
+  },
+  "Marte": {
+    "word": "Marte",
+    "definition": "Planeta de color rojizo del sistema solar.",
+    "variations": [
+      "Marte"
+    ],
+    "emoji": "🔴🪐"
+  },
+  "mascota": {
+    "word": "mascota",
+    "definition": "Animal que vive con una persona o familia y recibe cuidado y cariño.",
+    "variations": [
+      "mascota",
+      "mascotas"
+    ],
+    "emoji": "🐶🐥"
+  },
+  "matorral": {
+    "word": "matorral",
+    "definition": "Lugar con muchas plantas y arbustos juntos.",
+    "variations": [
+      "matorral",
+      "matorrales"
+    ],
+    "emoji": "🌿🌳"
+  },
+  "mburuvicha": {
+    "word": "mburuvicha",
+    "definition": "Palabra en guaraní que nombra al jefe o líder de una comunidad.",
+    "variations": [
+      "mburuvicha",
+      "mburuvichas"
+    ],
+    "emoji": "👑🗣️"
+  },
+  "medicinas": {
+    "word": "medicinas",
+    "definition": "Sustancias o remedios que ayudan a curar o aliviar enfermedades.",
+    "variations": [
+      "medicina",
+      "medicinas"
+    ],
+    "emoji": "💊🌿"
+  },
+  "medio ambiente": {
+    "word": "medio ambiente",
+    "definition": "Todo lo que nos rodea en la naturaleza y que debemos cuidar.",
+    "variations": [
+      "medio ambiente",
+      "ambiente",
+      "medio ambientes"
+    ],
+    "emoji": "🌎🌱"
+  },
+  "Mercurio": {
+    "word": "Mercurio",
+    "definition": "Planeta más cercano al Sol.",
+    "variations": [
+      "Mercurio"
+    ],
+    "emoji": "🪐"
+  },
+  "mestizo": {
+    "word": "mestizo",
+    "definition": "Persona nacida de la unión entre personas de distintos orígenes, como indígena y español.",
+    "variations": [
+      "mestizo",
+      "mestiza",
+      "mestizos",
+      "mestizas"
+    ],
+    "emoji": "👶🤝"
+  },
+  "mudarse": {
+    "word": "mudarse",
+    "definition": "Irse a vivir a otro lugar.",
+    "variations": [
+      "mudarse",
+      "mudaron",
+      "mudarse"
+    ],
+    "emoji": "🏠📦"
+  },
+  "naturaleza": {
+    "word": "naturaleza",
+    "definition": "Conjunto de plantas, animales, agua, aire y tierra.",
+    "variations": [
+      "naturaleza"
+    ],
+    "emoji": "🌿🌎"
+  },
+  "Neptuno": {
+    "word": "Neptuno",
+    "definition": "Planeta azul y lejano del sistema solar.",
+    "variations": [
+      "Neptuno"
+    ],
+    "emoji": "🔵🪐"
+  },
+  "observar": {
+    "word": "observar",
+    "definition": "Mirar con atención.",
+    "variations": [
+      "observar",
+      "observa",
+      "observó",
+      "observación"
+    ],
+    "emoji": "👀🔍"
+  },
+  "ogayguá": {
+    "word": "ogayguá",
+    "definition": "Palabra en guaraní que se refiere a la familia o al grupo que vive en una casa.",
+    "variations": [
+      "ogayguá",
+      "ogayguá"
+    ],
+    "emoji": "👨‍👩‍👧‍👦🏠"
+  },
+  "ordeñar": {
+    "word": "ordeñar",
+    "definition": "Sacar leche de animales como la vaca.",
+    "variations": [
+      "ordeñar",
+      "ordeñaban",
+      "ordeña",
+      "ordeñó"
+    ],
+    "emoji": "🐄🥛"
+  },
+  "otoño": {
+    "word": "otoño",
+    "definition": "Estación del año en la que muchas hojas se caen de los árboles.",
+    "variations": [
+      "otoño",
+      "otoños"
+    ],
+    "emoji": "🍂🍁"
+  },
+  "país": {
+    "word": "país",
+    "definition": "Territorio donde vive una población y que tiene gobierno propio.",
+    "variations": [
+      "país",
+      "países"
+    ],
+    "emoji": "🗺️🏛️"
+  },
+  "parque": {
+    "word": "parque",
+    "definition": "Lugar al aire libre con plantas y espacio para jugar o descansar.",
+    "variations": [
+      "parque",
+      "parques"
+    ],
+    "emoji": "🏞️🌳"
+  },
+  "pelota": {
+    "word": "pelota",
+    "definition": "Objeto redondo que se usa para jugar y para hacer deportes.",
+    "variations": [
+      "pelota",
+      "pelotas"
+    ],
+    "emoji": "⚽🏀"
+  },
+  "perezosos": {
+    "word": "perezosos",
+    "definition": "Personas que no quieren trabajar ni hacer esfuerzos.",
+    "variations": [
+      "perezoso",
+      "perezosos",
+      "perezosa",
+      "perezosas"
+    ],
+    "emoji": "😴🛋️"
+  },
+  "pescar": {
+    "word": "pescar",
+    "definition": "Sacar peces del agua para alimentarse o trabajar.",
+    "variations": [
+      "pescar",
+      "pescan",
+      "pescaba",
+      "pescaban"
+    ],
+    "emoji": "🎣🐟"
+  },
+  "planeta": {
+    "word": "planeta",
+    "definition": "Gran cuerpo del espacio que gira alrededor de una estrella, como la Tierra.",
+    "variations": [
+      "planeta",
+      "planetas"
+    ],
+    "emoji": "🪐🌍"
+  },
+  "planta": {
+    "word": "planta",
+    "definition": "Ser vivo que crece en la tierra y necesita agua, aire y luz.",
+    "variations": [
+      "planta",
+      "plantas"
+    ],
+    "emoji": "🌱🪴"
+  },
+  "población": {
+    "word": "población",
+    "definition": "Conjunto de personas que viven en un lugar.",
+    "variations": [
+      "población",
+      "poblaciones"
+    ],
+    "emoji": "👥🏙️"
+  },
+  "polvo": {
+    "word": "polvo",
+    "definition": "Conjunto de partículas muy pequeñas y secas.",
+    "variations": [
+      "polvo",
+      "polvos"
+    ],
+    "emoji": "🌫️"
+  },
+  "pozo": {
+    "word": "pozo",
+    "definition": "Hueco profundo en la tierra.",
+    "variations": [
+      "pozo",
+      "pozos"
+    ],
+    "emoji": "🕳️"
+  },
+  "presagios": {
+    "word": "presagios",
+    "definition": "Señales que algunas personas creen que anuncian algo que va a pasar.",
+    "variations": [
+      "presagio",
+      "presagios"
+    ],
+    "emoji": "🔮🦉"
+  },
+  "primavera": {
+    "word": "primavera",
+    "definition": "Estación del año en la que nacen flores y brotes nuevos.",
+    "variations": [
+      "primavera",
+      "primaveras"
+    ],
+    "emoji": "🌸🌱"
+  },
+  "procesiones": {
+    "word": "procesiones",
+    "definition": "Recorridos religiosos en grupo, generalmente por las calles.",
+    "variations": [
+      "procesión",
+      "procesiones"
+    ],
+    "emoji": "⛪🚶"
+  },
+  "raíces": {
+    "word": "raíces",
+    "definition": "Parte de la planta que crece bajo la tierra y la sostiene.",
+    "variations": [
+      "raíz",
+      "raíces"
+    ],
+    "emoji": "🌱🟤"
+  },
+  "raíz": {
+    "word": "raíz",
+    "definition": "Parte de la planta que está bajo la tierra y la ayuda a vivir y sostenerse.",
+    "variations": [
+      "raíz",
+      "raíces"
+    ],
+    "emoji": "🌱🟤"
+  },
+  "rama": {
+    "word": "rama",
+    "definition": "Parte del árbol o de una planta que sale del tronco.",
+    "variations": [
+      "rama",
+      "ramas"
+    ],
+    "emoji": "🌿🌳"
+  },
+  "ramo": {
+    "word": "ramo",
+    "definition": "Conjunto de flores unidas para regalar o decorar.",
+    "variations": [
+      "ramo",
+      "ramos"
+    ],
+    "emoji": "💐"
+  },
+  "recolectar": {
+    "word": "recolectar",
+    "definition": "Juntar o recoger cosas, como frutas o semillas.",
+    "variations": [
+      "recolectar",
+      "recolectó",
+      "recolecta"
+    ],
+    "emoji": "🧺🍎"
+  },
+  "regar": {
+    "word": "regar",
+    "definition": "Echar agua a las plantas para ayudarlas a crecer.",
+    "variations": [
+      "regar",
+      "regaron",
+      "regando"
+    ],
+    "emoji": "💧🪴"
+  },
+  "relato": {
+    "word": "relato",
+    "definition": "Historia que se cuenta con palabras.",
+    "variations": [
+      "relato",
+      "relatos"
+    ],
+    "emoji": "🗣️📚"
+  },
+  "representar": {
+    "word": "representar",
+    "definition": "Mostrar o simbolizar a una persona, grupo o país.",
+    "variations": [
+      "representar",
+      "representa",
+      "representamos",
+      "representó"
+    ],
+    "emoji": "🛡️🌍"
+  },
+  "respeto": {
+    "word": "respeto",
+    "definition": "Trato amable y correcto hacia uno mismo y hacia los demás.",
+    "variations": [
+      "respeto",
+      "respetar",
+      "respetuoso"
+    ],
+    "emoji": "🤝💙"
+  },
+  "río": {
+    "word": "río",
+    "definition": "Corriente de agua que va por la tierra.",
+    "variations": [
+      "río",
+      "ríos"
+    ],
+    "emoji": "🏞️💧"
+  },
+  "roca": {
+    "word": "roca",
+    "definition": "Pedazo duro de piedra que se encuentra en la naturaleza.",
+    "variations": [
+      "roca",
+      "rocas"
+    ],
+    "emoji": "🪨"
+  },
+  "rosa": {
+    "word": "rosa",
+    "definition": "Flor conocida por su belleza y su aroma. Puede tener distintos colores.",
+    "variations": [
+      "rosa",
+      "rosas"
+    ],
+    "emoji": "🌹"
+  },
+  "sabios": {
+    "word": "sabios",
+    "definition": "Personas con mucho conocimiento y experiencia.",
+    "variations": [
+      "sabio",
+      "sabios",
+      "sabia",
+      "sabias"
+    ],
+    "emoji": "🧠📚"
+  },
+  "Saturno": {
+    "word": "Saturno",
+    "definition": "Planeta conocido por sus anillos.",
+    "variations": [
+      "Saturno"
+    ],
+    "emoji": "🪐💍"
+  },
+  "sed": {
+    "word": "sed",
+    "definition": "Ganas o necesidad de beber agua.",
+    "variations": [
+      "sed"
+    ],
+    "emoji": "🥤💧"
+  },
+  "semilla": {
+    "word": "semilla",
+    "definition": "Parte de una planta de la que puede nacer otra nueva.",
+    "variations": [
+      "semilla",
+      "semillas"
+    ],
+    "emoji": "🌰🌱"
+  },
+  "sensaciones": {
+    "word": "sensaciones",
+    "definition": "Lo que una persona siente en su cuerpo o en sus emociones.",
+    "variations": [
+      "sensación",
+      "sensaciones"
+    ],
+    "emoji": "👐💭"
+  },
+  "sequía": {
+    "word": "sequía",
+    "definition": "Tiempo largo en que no llueve y falta agua.",
+    "variations": [
+      "sequía",
+      "sequías"
+    ],
+    "emoji": "☀️🚱"
+  },
+  "ser vivo": {
+    "word": "ser vivo",
+    "definition": "Ser que tiene vida, como las personas, los animales y las plantas.",
+    "variations": [
+      "ser vivo",
+      "seres vivos"
+    ],
+    "emoji": "🐦🌱"
+  },
+  "soberano": {
+    "word": "soberano",
+    "definition": "Que tiene el poder de gobernarse por sí mismo.",
+    "variations": [
+      "soberano",
+      "soberana",
+      "soberanos",
+      "soberanas"
+    ],
+    "emoji": "👑🛡️"
+  },
+  "socorrer": {
+    "word": "socorrer",
+    "definition": "Ayudar rápido a alguien que se lastimó o está en peligro.",
+    "variations": [
+      "socorrer",
+      "socorrerla",
+      "socorrió"
+    ],
+    "emoji": "🆘🤝"
+  },
+  "solidaridad": {
+    "word": "solidaridad",
+    "definition": "Ayuda y apoyo que se da a otras personas cuando lo necesitan.",
+    "variations": [
+      "solidaridad",
+      "solidario",
+      "solidaria"
+    ],
+    "emoji": "🤲❤️"
+  },
+  "sombra": {
+    "word": "sombra",
+    "definition": "Zona oscura que aparece cuando algo tapa la luz.",
+    "variations": [
+      "sombra",
+      "sombras"
+    ],
+    "emoji": "🌥️🌳"
+  },
+  "territorio": {
+    "word": "territorio",
+    "definition": "Espacio o tierra que pertenece a un pueblo, comunidad o país.",
+    "variations": [
+      "territorio",
+      "territorios"
+    ],
+    "emoji": "🗺️📍"
+  },
+  "Tierra": {
+    "word": "Tierra",
+    "definition": "Planeta en el que vivimos.",
+    "variations": [
+      "Tierra"
+    ],
+    "emoji": "🌍🏡"
+  },
+  "tribu": {
+    "word": "tribu",
+    "definition": "Grupo de personas que comparten origen, costumbres y organización propia.",
+    "variations": [
+      "tribu",
+      "tribus"
+    ],
+    "emoji": "👥🏕️"
+  },
+  "tropezar": {
+    "word": "tropezar",
+    "definition": "Chocar el pie con algo al caminar y casi caer o caer.",
+    "variations": [
+      "tropezar",
+      "tropezó",
+      "tropieza"
+    ],
+    "emoji": "🚶🪨"
+  },
+  "tuva": {
+    "word": "tuva",
+    "definition": "Palabra en guaraní que significa padre.",
+    "variations": [
+      "tuva",
+      "tuva"
+    ],
+    "emoji": "👨💛"
+  },
+  "Urano": {
+    "word": "Urano",
+    "definition": "Planeta que gira muy inclinado.",
+    "variations": [
+      "Urano"
+    ],
+    "emoji": "🪐"
+  },
+  "vacaciones": {
+    "word": "vacaciones",
+    "definition": "Tiempo de descanso en el que no hay clases o trabajo habitual.",
+    "variations": [
+      "vacación",
+      "vacaciones"
+    ],
+    "emoji": "🏖️🎉"
+  },
+  "velas": {
+    "word": "velas",
+    "definition": "Objetos de cera que se encienden para dar luz.",
+    "variations": [
+      "vela",
+      "velas"
+    ],
+    "emoji": "🕯️✨"
+  },
+  "Venus": {
+    "word": "Venus",
+    "definition": "Planeta que está después de Mercurio en el sistema solar.",
+    "variations": [
+      "Venus"
+    ],
+    "emoji": "🪐"
+  },
+  "víbora": {
+    "word": "víbora",
+    "definition": "Tipo de serpiente.",
+    "variations": [
+      "víbora",
+      "víboras"
+    ],
+    "emoji": "🐍🌿"
+  },
+  "vista": {
+    "word": "vista",
+    "definition": "Sentido que permite ver.",
+    "variations": [
+      "vista"
+    ],
+    "emoji": "👀"
+  }
+}
